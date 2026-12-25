@@ -1,0 +1,22 @@
+# Secrets - contains your MySQL password
+.env
+
+# Raw data - download from Kaggle (geolocation CSV exceeds GitHub's upload limit)
+data/raw/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Power BI local cache / per-user settings (regenerated on refresh)
+**/.pbi/cache.abf
+**/.pbi/localSettings.json
+
+# Excel lock files (created while a workbook is open)
+~$*.xlsx

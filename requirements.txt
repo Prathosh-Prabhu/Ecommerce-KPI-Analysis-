@@ -1,0 +1,21 @@
+# Python packages for the pipeline and analysis notebooks.
+# Install with:  pip install -r requirements.txt
+
+# database connection + pipeline
+pandas>=2.0
+sqlalchemy>=2.0
+pymysql>=1.1
+cryptography>=41.0
+python-dotenv>=1.0
+
+# Excel workbook (pipeline/export_excel.py); pywin32 adds the pivot tables on Windows
+openpyxl>=3.1
+pywin32>=306; sys_platform == "win32"
+
+# statistics + charts (notebooks/01_analysis.ipynb)
+scipy>=1.11
+matplotlib>=3.7
+seaborn>=0.13
+
+# run the notebooks
+notebook>=7.0
